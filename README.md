@@ -35,7 +35,7 @@ brew install swift-complexity-mcp
 
 ## Why prebuilt binary, not build-from-source?
 
-The legacy sibling tap `homebrew-geohash` uses build-from-source — that pattern requires Xcode and takes minutes. swift-complexity already produces multi-arch binary tarballs (`SwiftComplexityCLI-<ver>-{macos-arm64,macos-x86_64,linux-x86_64}.tar.gz`) in `release.yml`. Using those:
+The legacy sibling tap `homebrew-geohash` uses build-from-source — that pattern requires Xcode and takes minutes. swift-complexity already produces multi-arch binary tarballs (`SwiftComplexityCLI-<ver>-{macos-arm64,macos-x86_64,linux-x86_64,linux-aarch64}.tar.gz`) in `release.yml`. Using those:
 
 | | build-from-source | prebuilt binary (this draft) |
 |---|---|---|
@@ -58,11 +58,11 @@ For manual bootstrap or future debugging:
 ```bash
 VERSION=0.1.0
 BASE="https://github.com/fummicc1/swift-complexity/releases/download/v${VERSION}"
-for V in macos-arm64 macos-x86_64 linux-x86_64; do
+for V in macos-arm64 macos-x86_64 linux-x86_64 linux-aarch64; do
   printf "CLI %-15s " "$V"
   curl -sSL "${BASE}/SwiftComplexityCLI-${VERSION}-${V}.tar.gz.sha256" | awk '{print $1}'
 done
-for V in macos-arm64 macos-x86_64 linux-x86_64; do
+for V in macos-arm64 macos-x86_64 linux-x86_64 linux-aarch64; do
   printf "MCP %-15s " "$V"
   curl -sSL "${BASE}/SwiftComplexityMCP-${VERSION}-${V}.tar.gz.sha256" | awk '{print $1}'
 done
