@@ -16,6 +16,10 @@ class SwiftComplexity < Formula
   end
 
   on_linux do
+    on_arm do
+      url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityCLI-#{version}-linux-aarch64.tar.gz"
+      sha256 "de7e95bd59392951982b2db82522bc4d4a65fc1713b71410cdb9de0155197295"
+    end
     on_intel do
       url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityCLI-#{version}-linux-x86_64.tar.gz"
       sha256 "0184046bf8b0b0deb24f20d93401d056b6d00fd8d03f22bacf179d4e066dc1bf"
