@@ -1,28 +1,28 @@
 class SwiftComplexityMcp < Formula
   desc "MCP server exposing swift-complexity to LLM agents"
   homepage "https://github.com/fummicc1/swift-complexity"
-  version "1.7.0"
+  version "1.8.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityMCP-#{version}-macos-arm64.tar.gz"
-      sha256 "0bddc8b788d30b7924baaf16e56c8ac0c644895d4ea5bb17e7583102906cb970"
+      sha256 "fcaa8787f17c8ac321ed430e5e2c9480dd103d8d2aab4b25ea579a937f3c128b"
     end
     on_intel do
       url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityMCP-#{version}-macos-x86_64.tar.gz"
-      sha256 "a6ec0272d68966e889d025a90ea301ed018cf6cd2bbe3a831ea98f61c78ed572"
+      sha256 "ae3f8cba534ebb79d8e0b2990cb05798ab62ffcf7af257813b510b23a597dfa2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityMCP-#{version}-linux-aarch64.tar.gz"
-      sha256 "36ba9a98fed9fb06b8686aecd084dd385fd04cdfca94fab6fe0297688bfe19fb"
+      sha256 "bd4640caf1865f63958c8521a73c1ed5d9bd7ea1d05fb011e42d00c2f90baff6"
     end
     on_intel do
       url "https://github.com/fummicc1/swift-complexity/releases/download/v#{version}/SwiftComplexityMCP-#{version}-linux-x86_64.tar.gz"
-      sha256 "bef87781ea37f56c95fb2b2076d4c4667b35a9252bc693eba591eb351ce92da7"
+      sha256 "7312e13b7e93e29fb361a7abd3be42c2cfb640d6af7144fd67d6dbe05fa86e59"
     end
   end
 
